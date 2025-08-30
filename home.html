@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" href="https://wallpapers.com/images/file/rcb-royal-challengers-glowing-green-logo-urs2kmd61zp9k8tz.jpg">
+    <script>
+        // Array of background image URLs
+        const backgrounds = [
+            "https://wallpaperaccess.com/full/2009378.jpg",
+            "https://wallpaperaccess.com/full/7448691.jpg",
+            "https://wallpaperaccess.com/full/5015464.jpg",
+            "https://wallpaperaccess.com/full/7448688.jpg",
+            "https://w0.peakpx.com/wallpaper/323/518/HD-wallpaper-rcb-dust-agd-avengers-dust-ipl2019-logo-play-bold-spiderman-dust-vector-art.jpg"
+        ];
+
+        // Index to keep track of the current background
+        let index = 0;
+
+        // Function to change the background image
+        function changeBackground() {
+            document.body.style.backgroundImage = `url(${backgrounds[index]})`;
+            index = (index + 1) % backgrounds.length; // Cycle through images
+        }
+
+        // Change background every 10 seconds (10000 milliseconds)
+        setInterval(changeBackground, 8000);
+
+        // Initial background load
+        changeBackground();
+    </script>
+
+</head>
+<body>
+    <div class="head">
+        <header class="header">
+            <div class="logo-container">
+                <a><img src="https://www.royalchallengers.com/themes/custom/rcbbase/images/header/RCB-NewLOGO.png" alt="Logo" class="logo"></a>
+                <h4 class="play-bold">#play bold</h4>
+            </div>
+            <marquee behavior="alternate" width="200px" class="marquee1">
+                <h1 class="title">RCB</h1>
+            </marquee>
+        </header>
+    </div>
+
+    <div class="nav-buttons" >
+        <a href="gallery.html" class="nav-link glossy-button" >Gallery</a>
+        <a href="contacts.html" class="nav-link glossy-button">Contacts</a>
+        <a href="branch.html" class="nav-link glossy-button">Branches</a>
+        <a href="courses.html" class="nav-link glossy-button">Courses</a>
+        <a href="login.html" class="nav-link glossy-button">Login</a>
+        <a href="signup.html" class="nav-link glossy-button">Signup</a>
+    </div>
+
+    <p class="about-section">
+        <button><a href="dummy.html"  class="text" style="text-decoration: none; font-family: 'Arial', sans-serif;"><font  style="font-family: sans-serif;"><h6 style="font-family:Arial, Helvetica, sans-serif">ABOUT ME</h6></font></a></button>
+    </p>
+    <hr style="height:2px;border-width:2px;color:gray;background-color:gray;width:30%;margin-left:35%;border-style:dotted;border-width:2px;">
+    <h4>To vist the official page</h4>
+    <hr style="height:2px;border-width:2px;color:gray;background-color:gray;width:30%;margin-left:35%;border-style:dotted;border-width:2px;">
+    <h5 color="white"><a href="https://www.royalchallengers.com/" style=" text-decoration: none;">RCB</a></h5>
+
+
+</body>
+</html>
